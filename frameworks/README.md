@@ -32,9 +32,11 @@ This directory contains framework documentation in both **Markdown** and **PDF**
 ## How to Generate PDFs from Markdown:
 
 ### Option 1: Pandoc (Recommended for Markdown)
+
 Pandoc is a universal document converter that works great with markdown.
 
 **Install Pandoc:**
+
 ```bash
 # Ubuntu/Debian
 sudo apt-get install pandoc texlive-latex-recommended texlive-fonts-recommended
@@ -47,6 +49,7 @@ brew install pandoc basictex
 ```
 
 **Convert to PDF:**
+
 ```bash
 # Basic conversion
 pandoc k12-digital-campus-framework.md -o k12-digital-campus-framework.pdf
@@ -66,12 +69,14 @@ pandoc k12-support-process-framework.md -o k12-support-process-framework.pdf --t
 ```
 
 ### Option 2: Markdown to PDF Online Tools
+
 - **Markdown PDF** (VS Code extension)
 - **Dillinger.io** - Online markdown editor with PDF export
 - **StackEdit.io** - Markdown editor with PDF export
 - **Marked 2** (macOS) - Professional markdown previewer
 
 ### Option 3: Print Web Page to PDF
+
 1. Open the framework page in browser (e.g., https://learning.nyuchi.com/framework)
 2. Press Ctrl/Cmd + P (Print)
 3. Select "Save as PDF"
@@ -79,13 +84,16 @@ pandoc k12-support-process-framework.md -o k12-support-process-framework.pdf --t
 5. Save with appropriate filename
 
 ### Option 4: Professional Design Tools
+
 Create professionally designed PDFs with branding:
+
 - **Canva** - Easy drag-and-drop design
 - **Adobe InDesign** - Professional layout
 - **Affinity Publisher** - One-time purchase alternative
 - **Figma** - Collaborative design tool
 
 **Professional PDF Features:**
+
 - Nyuchi Learning branding and logo
 - Table of contents with page numbers
 - Headers and footers
@@ -97,6 +105,7 @@ Create professionally designed PDFs with branding:
 ## Temporary Solution
 
 Until PDFs are generated, the download links will:
+
 - Fall back to opening the web page
 - Show a "PDF coming soon" message
 - Or allow users to generate their own PDF using the methods above
@@ -104,6 +113,7 @@ Until PDFs are generated, the download links will:
 ## File Specifications
 
 ### Markdown Files (.md)
+
 - **Format**: GitHub-flavored Markdown
 - **Benefits:**
   - Easy to edit and version control
@@ -113,6 +123,7 @@ Until PDFs are generated, the download links will:
   - Searchable and accessible
 
 ### PDF Files (.pdf)
+
 - **Format**: PDF/A for long-term archival
 - **Max Size**: 10MB per file
 - **Branding**: Include Nyuchi Learning logo

@@ -31,16 +31,19 @@ This document defines the comprehensive support process for teachers, students, 
 ### Three-Tier Support Model
 
 #### Tier 0: AI Self-Service
+
 - **Purpose:** Immediate assistance via chatbot and knowledge bank
 - **Resolution Rate:** 40%
 - **Availability:** 24/7 instant support
 
 #### Tier 1: EdTech Team (Customer Success)
+
 - **Purpose:** User experience support and training
 - **Resolution Rate:** 70% of escalations
 - **Coverage:** 7:00 AM - 6:00 PM (school days)
 
 #### Tier 2: IT Operations
+
 - **Purpose:** Technical infrastructure and backend systems
 - **SLA Compliance:** 95%
 - **Coverage:** 24/7 on-call for critical issues
@@ -59,15 +62,18 @@ This document defines the comprehensive support process for teachers, students, 
 ### Tier 0: AI-Powered Self-Service
 
 #### Purpose
+
 Provide instant, 24/7 support for common questions and issues.
 
 #### Capabilities
+
 - Natural language understanding
 - Knowledge bank search and article recommendations
 - Contextual follow-up questions
 - Ticket creation when unresolved
 
 #### Success Criteria
+
 - 40% resolution rate without human intervention
 - <30 seconds average response time
 - User satisfaction >4.0/5.0 for resolved issues
@@ -77,9 +83,11 @@ Provide instant, 24/7 support for common questions and issues.
 ### Tier 1: EdTech Team (Customer Success)
 
 #### Purpose
+
 Front-facing support focused on user experience, training, and platform usage.
 
 #### Team Composition
+
 - 3-5 EdTech specialists
 - 1 team lead
 - Coverage: 7:00 AM - 6:00 PM (school days)
@@ -109,9 +117,11 @@ Front-facing support focused on user experience, training, and platform usage.
 ### Tier 2: IT Ops (Technical Support)
 
 #### Purpose
+
 Backend technical infrastructure support and complex troubleshooting.
 
 #### Team Composition
+
 - 2-4 IT support specialists
 - 1 IT manager
 - 1 network administrator
@@ -179,27 +189,31 @@ User Access Support Portal
 
 ### Initial Classification Matrix
 
-| Issue Category | Keywords/Indicators | Route To | Priority |
-|----------------|---------------------|----------|----------|
-| Authentication & Access | login, password, forgot password, locked out | EdTech | Medium |
-| Platform Navigation | how do I, where is, can't find, tutorial | EdTech | Low |
-| Network/Connectivity | can't connect, internet down, wifi, network error | IT Ops | High |
-| Hardware Issues | device broken, screen, keyboard, chromebook | IT Ops | High |
-| System Error/Crash | error message, crashed, frozen, won't load | IT Ops | Critical |
-| Security Concerns | hacked, suspicious, data breach, unauthorized | IT Ops | Critical |
+| Issue Category          | Keywords/Indicators                               | Route To | Priority |
+| ----------------------- | ------------------------------------------------- | -------- | -------- |
+| Authentication & Access | login, password, forgot password, locked out      | EdTech   | Medium   |
+| Platform Navigation     | how do I, where is, can't find, tutorial          | EdTech   | Low      |
+| Network/Connectivity    | can't connect, internet down, wifi, network error | IT Ops   | High     |
+| Hardware Issues         | device broken, screen, keyboard, chromebook       | IT Ops   | High     |
+| System Error/Crash      | error message, crashed, frozen, won't load        | IT Ops   | Critical |
+| Security Concerns       | hacked, suspicious, data breach, unauthorized     | IT Ops   | Critical |
 
 ### Auto-Escalation Rules
 
 #### System-Wide Issues
+
 If 5+ users report same issue in 1 hour → Escalate to High/Critical
 
 #### Teacher During Class
+
 Teacher blocked during school hours → Escalate to High
 
 #### Testing Deadlines
+
 Assessment issue with <2 days until test → Escalate to High
 
 #### SLA Risk
+
 Ticket age >150% of SLA time → Auto-escalate priority
 
 ---
@@ -209,20 +223,20 @@ Ticket age >150% of SLA time → Auto-escalate priority
 ### Response Time SLAs
 
 | Priority Level | Tier 0 (AI) | Tier 1 (EdTech) | Tier 2 (IT Ops) |
-|----------------|-------------|-----------------|-----------------|
-| **Critical** | Instant | 15 minutes | 30 minutes |
-| **High** | Instant | 2 hours | 4 hours |
-| **Medium** | Instant | 4 hours | 8 hours |
-| **Low** | Instant | 1 business day | 2 business days |
+| -------------- | ----------- | --------------- | --------------- |
+| **Critical**   | Instant     | 15 minutes      | 30 minutes      |
+| **High**       | Instant     | 2 hours         | 4 hours         |
+| **Medium**     | Instant     | 4 hours         | 8 hours         |
+| **Low**        | Instant     | 1 business day  | 2 business days |
 
 ### Resolution Time SLAs
 
 | Priority Level | Tier 1 (EdTech) | Tier 2 (IT Ops) |
-|----------------|-----------------|-----------------|
-| **Critical** | 1 hour | 4 hours |
-| **High** | 8 hours | 1 business day |
-| **Medium** | 2 business days | 3 business days |
-| **Low** | 5 business days | 5 business days |
+| -------------- | --------------- | --------------- |
+| **Critical**   | 1 hour          | 4 hours         |
+| **High**       | 8 hours         | 1 business day  |
+| **Medium**     | 2 business days | 3 business days |
+| **Low**        | 5 business days | 5 business days |
 
 ### Service Level Objectives (SLOs)
 
@@ -242,6 +256,7 @@ Ticket age >150% of SLA time → Auto-escalate priority
 These fields are automatically collected when a user interacts with the AI chatbot:
 
 #### Required Fields
+
 - ticket_id (auto-generated UUID)
 - user_id, user_email, user_name
 - user_type (Teacher/Student/Parent)
@@ -250,6 +265,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 - timestamp_created
 
 #### Auto-Captured Data
+
 - chat_transcript (full AI conversation)
 - articles_viewed, articles_helpful
 - ai_suggested_category
@@ -263,6 +279,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Tier 1: EdTech Team - Enhanced Fields
 
 #### EdTech-Specific Fields
+
 - assigned_agent, priority
 - category, subcategory
 - platform_area, affected_feature
@@ -276,26 +293,31 @@ These fields are automatically collected when a user interacts with the AI chatb
 #### Category Options
 
 **Account:**
+
 - Password Reset
 - Username Issues
 - Access Permissions
 
 **Training:**
+
 - Platform Navigation
 - Feature Tutorial
 - Onboarding
 
 **Content:**
+
 - Assignments
 - Grades
 - Curriculum Materials
 
 **Feature:**
+
 - Enhancement Request
 - Bug Report
 - Integration
 
 **Communication:**
+
 - Messaging
 - Notifications
 - Announcements
@@ -305,6 +327,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Tier 2: IT Ops - Comprehensive Fields
 
 #### Technical Fields
+
 - incident_type, affected_systems
 - impact_scope (Single/Multiple/School-wide)
 - service_outage (true/false)
@@ -315,6 +338,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 - vendor_ticket_id, vendor_name
 
 #### Security & Compliance
+
 - security_incident (true/false)
 - security_team_notified
 - incident_report_id
@@ -330,6 +354,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Phase 1: Foundation (Weeks 1-4)
 
 #### Week 1: Planning & Requirements
+
 - Assemble implementation team
 - Review framework with stakeholders
 - Document existing support volume
@@ -337,18 +362,21 @@ These fields are automatically collected when a user interacts with the AI chatb
 - Create project timeline
 
 #### Week 2: Knowledge Bank Development
+
 - Audit existing documentation
 - Create knowledge bank structure
 - Write initial 50 articles
 - Create article authoring process
 
 #### Week 3: AI Chatbot Setup
+
 - Select AI chatbot platform
 - Configure and train chatbot
 - Test internally (50+ scenarios)
 - Integrate with portal
 
 #### Week 4: Ticketing System Configuration
+
 - Select ticketing system
 - Configure ticket fields
 - Set up automation rules
@@ -360,6 +388,7 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Phase 2: Integration & Training (Weeks 5-8)
 
 #### Week 5: System Integration
+
 - Connect AI chatbot to ticketing
 - Integrate EdTech and IT Ops systems
 - Set up SSO authentication
@@ -367,12 +396,14 @@ These fields are automatically collected when a user interacts with the AI chatb
 - Integrate with SIS/LMS
 
 #### Week 6-7: Team Training
+
 - Conduct EdTech team training (2-day intensive)
 - Create quick reference guides
 - Conduct IT Ops training (1-day)
 - Review escalation process
 
 #### Week 8: Pilot Testing
+
 - Select pilot group (50-100 users)
 - Launch soft pilot
 - Monitor pilot metrics
@@ -383,17 +414,20 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Phase 3: Launch & Optimization (Weeks 9-12)
 
 #### Week 9: Launch Preparation
+
 - Create launch communication plan
 - Prepare team for increased volume
 - Final system testing
 - Set up monitoring and alerting
 
 #### Week 10: Launch Week
+
 - Monday: Soft launch
 - Tuesday-Thursday: Monitor & adjust
 - Friday: Week 1 review
 
 #### Week 11-12: Optimization & Review
+
 - Analyze data and trends
 - Expand knowledge bank
 - Refine AI training
@@ -405,18 +439,21 @@ These fields are automatically collected when a user interacts with the AI chatb
 ### Phase 4: Continuous Improvement (Ongoing)
 
 #### Monthly Activities
+
 - Metrics review and analysis
 - Knowledge bank maintenance
 - AI training updates
 - Team development sessions
 
 #### Quarterly Activities
+
 - Comprehensive system audit
 - User satisfaction survey
 - SLA review and adjustment
 - Stakeholder presentation
 
 #### Annual Activities
+
 - Full process audit
 - Industry benchmarking
 - Technology refresh evaluation
@@ -427,9 +464,11 @@ These fields are automatically collected when a user interacts with the AI chatb
 ## Implementation Budget
 
 ### Initial Setup (Year 1)
+
 **$15,000 - $35,000**
 
 Includes:
+
 - Ticketing system setup and licensing
 - AI chatbot platform and training
 - Knowledge bank development
@@ -437,9 +476,11 @@ Includes:
 - Integration with existing systems
 
 ### Annual Operating Cost
+
 **$50,000 - $120,000**
 
 Includes:
+
 - Staff salaries (EdTech specialists, IT Ops)
 - Software licenses (ticketing, chatbot, monitoring)
 - On-call compensation
@@ -454,24 +495,24 @@ Includes:
 
 ### Year 1 Setup Costs
 
-| Component | Low End | High End |
-|-----------|---------|----------|
-| Ticketing System | $3,000 | $8,000 |
-| AI Chatbot Platform | $5,000 | $12,000 |
-| Knowledge Bank CMS | $2,000 | $5,000 |
-| Training & Onboarding | $3,000 | $7,000 |
-| System Integration | $2,000 | $3,000 |
-| **TOTAL** | **$15,000** | **$35,000** |
+| Component             | Low End     | High End    |
+| --------------------- | ----------- | ----------- |
+| Ticketing System      | $3,000      | $8,000      |
+| AI Chatbot Platform   | $5,000      | $12,000     |
+| Knowledge Bank CMS    | $2,000      | $5,000      |
+| Training & Onboarding | $3,000      | $7,000      |
+| System Integration    | $2,000      | $3,000      |
+| **TOTAL**             | **$15,000** | **$35,000** |
 
 ### Annual Operating Costs
 
-| Component | Low End | High End |
-|-----------|---------|----------|
-| EdTech Team Salaries | $25,000 | $60,000 |
-| IT Ops Team Salaries | $20,000 | $50,000 |
-| Software Licenses | $3,000 | $8,000 |
-| On-Call Compensation | $2,000 | $2,000 |
-| **TOTAL** | **$50,000** | **$120,000** |
+| Component            | Low End     | High End     |
+| -------------------- | ----------- | ------------ |
+| EdTech Team Salaries | $25,000     | $60,000      |
+| IT Ops Team Salaries | $20,000     | $50,000      |
+| Software Licenses    | $3,000      | $8,000       |
+| On-Call Compensation | $2,000      | $2,000       |
+| **TOTAL**            | **$50,000** | **$120,000** |
 
 ---
 
@@ -566,6 +607,7 @@ Includes:
 ### Initial Training (50+ Scenarios)
 
 **Account & Access (15)**
+
 - Password reset
 - Username lookup
 - Account locked
@@ -573,6 +615,7 @@ Includes:
 - SSO problems
 
 **Platform Navigation (15)**
+
 - Finding assignments
 - Submitting work
 - Checking grades
@@ -580,6 +623,7 @@ Includes:
 - Downloading resources
 
 **Technical Issues (10)**
+
 - Browser compatibility
 - App not loading
 - File upload errors
@@ -587,6 +631,7 @@ Includes:
 - Printing problems
 
 **General Questions (10)**
+
 - School calendar
 - Support hours
 - Contact information
@@ -629,4 +674,4 @@ Framework Page: https://learning.nyuchi.com/support-framework
 
 ---
 
-*Generated with love for African education • Zimbabwe-born, Africa-ready • October 2025*
+_Generated with love for African education • Zimbabwe-born, Africa-ready • October 2025_

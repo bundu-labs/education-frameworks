@@ -39,21 +39,27 @@ This framework transforms a K-12 school into a digitally-enabled learning ecosys
 ### Core Values
 
 #### 1. Universal Access
+
 Digital tools available to all, regardless of socioeconomic status.
 
 #### 2. Digital Literacy First
+
 Technology enablement paired with critical thinking and digital citizenship.
 
 #### 3. Mobile-Centric
+
 Recognizing that smartphones are primary access devices for most users.
 
 #### 4. Cost Efficiency
+
 Open-source and cloud solutions to maximize limited school budgets.
 
 #### 5. Data-Driven Decisions
+
 Analytics and insights inform instruction, support, and strategy.
 
 #### 6. Community-Centered
+
 Seamless experience across students, staff, and parents/guardians.
 
 ### Context: Why This Matters Now (2024-2050)
@@ -205,21 +211,25 @@ The framework uses a cloud and open-source stack optimized for cost efficiency.
 ### AI/ML Use Cases
 
 #### 1. Early Warning Systems
+
 Identifies at-risk students before they fail using attendance, grades, and engagement data.
 
 **Impact:** Prevent 15-25% of at-risk situations with early intervention
 
 #### 2. Personalized Learning Paths
+
 Suggests courses and skill development based on transcript, interests, and career goals.
 
 **Impact:** Increases course relevance and completion rates
 
 #### 3. Predictive Resource Allocation
+
 Forecasts staffing and support needs based on historical demand patterns.
 
 **Impact:** Proactive planning prevents mid-year crises
 
 #### 4. Curriculum Effectiveness
+
 Measures which teaching approaches work best for different student populations.
 
 **Impact:** Continuous curriculum improvement based on evidence
@@ -238,17 +248,20 @@ Measures which teaching approaches work best for different student populations.
 ### Phase 1: Foundation (Year 1)
 
 #### Months 1-3: Infrastructure & Planning
+
 - Audit current systems
 - Deploy core stack (Google Workspace, Moodle LMS)
 - Establish data warehouse and SSO
 - Develop digital literacy curriculum
 
 #### Months 4-6: Access & Device Rollout
+
 - 1:1 device distribution
 - Wi-Fi expansion via E-Rate
 - Student digital citizenship launch
 
 #### Months 7-12: Digital Literacy & Pilot
+
 - Middle school coding introduction
 - Early warning system pilot
 - Basic student portal launch
@@ -288,14 +301,14 @@ Measures which teaching approaches work best for different student populations.
 
 ### 3-Year Total Investment: $181,000
 
-| Component | Year 1 | Year 2 | Year 3 | Total |
-|-----------|--------|--------|--------|-------|
-| Infrastructure | $23,000 | $13,000 | $10,000 | $46,000 |
-| Devices & Platforms | $24,000 | $12,000 | $9,000 | $45,000 |
-| Data & AI | $12,000 | $17,000 | $12,000 | $41,000 |
-| Professional Development | $10,000 | $9,000 | $6,000 | $25,000 |
-| Contingency (10%) | $6,000 | $5,000 | $4,000 | $15,000 |
-| **TOTAL** | **$78,000** | **$59,000** | **$44,000** | **$181,000** |
+| Component                | Year 1      | Year 2      | Year 3      | Total        |
+| ------------------------ | ----------- | ----------- | ----------- | ------------ |
+| Infrastructure           | $23,000     | $13,000     | $10,000     | $46,000      |
+| Devices & Platforms      | $24,000     | $12,000     | $9,000      | $45,000      |
+| Data & AI                | $12,000     | $17,000     | $12,000     | $41,000      |
+| Professional Development | $10,000     | $9,000      | $6,000      | $25,000      |
+| Contingency (10%)        | $6,000      | $5,000      | $4,000      | $15,000      |
+| **TOTAL**                | **$78,000** | **$59,000** | **$44,000** | **$181,000** |
 
 ### Funding Sources
 
@@ -400,4 +413,4 @@ Framework Page: https://learning.nyuchi.com/framework
 
 ---
 
-*Generated with love for African education • Zimbabwe-born, Africa-ready • October 2025*
+_Generated with love for African education • Zimbabwe-born, Africa-ready • October 2025_
