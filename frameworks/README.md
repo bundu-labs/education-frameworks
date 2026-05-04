@@ -7,6 +7,7 @@ This directory contains framework documentation in both **Markdown** and **PDF**
 ### Markdown Source Files (✅ Available)
 
 1. **k12-digital-campus-framework.md**
+
    - Main digital transformation framework
    - Comprehensive 12-section guide
    - Tables, budgets, implementation roadmap
@@ -21,9 +22,11 @@ This directory contains framework documentation in both **Markdown** and **PDF**
 ### PDF Files (🔄 To Be Generated)
 
 1. **k12-digital-campus-framework.pdf**
+
    - Generated from `.md` source file
 
 2. **k12-support-process-framework.pdf**
+
    - Generated from `.md` source file
 
 3. **digital-literacy-framework.pdf**
