@@ -1,149 +1,65 @@
-# Framework Downloads - PDF Files
+# Framework Downloads
 
-This directory contains framework documentation in both **Markdown** and **PDF** formats.
+This directory ships each Bundu Education framework as both **Markdown**
+(editable source) and **PDF** (print-ready). Vercel serves the files
+with `Content-Disposition: attachment` so any link with the matching
+URL downloads instead of rendering inline.
 
-## Available Files:
+## Available files
 
-### Markdown Source Files (✅ Available)
+| Slug                          |     Markdown      |        PDF        |
+| ----------------------------- | :---------------: | :---------------: |
+| k12-digital-campus-framework  |        ✅         |        ✅         |
+| k12-support-process-framework |        ✅         |        ✅         |
+| digital-literacy-framework    | ⏳ pending source | ⏳ pending source |
 
-1. **k12-digital-campus-framework.md**
+## Regenerating PDFs
 
-   - Main digital transformation framework
-   - Comprehensive 12-section guide
-   - Tables, budgets, implementation roadmap
-   - Ready for PDF conversion
-
-2. **k12-support-process-framework.md**
-   - Support process documentation
-   - Three-tier support model (AI, EdTech, IT Ops)
-   - SLA recommendations, ticket fields, implementation checklist
-   - Ready for PDF conversion
-
-### PDF Files (🔄 To Be Generated)
-
-1. **k12-digital-campus-framework.pdf**
-
-   - Generated from `.md` source file
-
-2. **k12-support-process-framework.pdf**
-
-   - Generated from `.md` source file
-
-3. **digital-literacy-framework.pdf**
-   - Not yet created (source markdown needed)
-
-## How to Generate PDFs from Markdown:
-
-### Option 1: Pandoc (Recommended for Markdown)
-
-Pandoc is a universal document converter that works great with markdown.
-
-**Install Pandoc:**
+PDFs are generated from the Markdown files by a Node script using
+`marked` + headless Chromium (Puppeteer). Run it whenever you edit a
+framework:
 
 ```bash
-# Ubuntu/Debian
-sudo apt-get install pandoc texlive-latex-recommended texlive-fonts-recommended
-
-# macOS
-brew install pandoc basictex
-
-# Windows
-# Download from https://pandoc.org/installing.html
+npm --workspace=@bundu/www run frameworks:pdf
 ```
 
-**Convert to PDF:**
+The script:
 
-```bash
-# Basic conversion
-pandoc k12-digital-campus-framework.md -o k12-digital-campus-framework.pdf
+- Reads every `*.md` in this directory (skips `README.md`).
+- Renders it through `marked` and our brand stylesheet (Noto Serif
+  display, Noto Sans body, JetBrains Mono code).
+- Prints to A4 with page numbers in the footer.
+- Writes a `*.pdf` next to the source.
 
-# With table of contents and styling
-pandoc k12-digital-campus-framework.md \
-  --toc \
-  --toc-depth=2 \
-  --pdf-engine=xelatex \
-  -V geometry:margin=1in \
-  -V fontsize=11pt \
-  -o k12-digital-campus-framework.pdf
+Commit both the `.md` and the regenerated `.pdf` so the live site
+serves them together.
 
-# Convert both frameworks
-pandoc k12-digital-campus-framework.md -o k12-digital-campus-framework.pdf --toc
-pandoc k12-support-process-framework.md -o k12-support-process-framework.pdf --toc
-```
+## Adding a new framework
 
-### Option 2: Markdown to PDF Online Tools
+1. Drop `your-new-framework.md` into this directory.
+2. Run `npm --workspace=@bundu/www run frameworks:pdf` to mint
+   `your-new-framework.pdf`.
+3. Add the download buttons on the matching `apps/bundu/src/pages/education/*.astro`
+   page (see `k12-digital-campus.astro` for the pattern).
+4. Add an entry to the table above.
+5. Commit `.md`, `.pdf`, and the page changes together.
 
-- **Markdown PDF** (VS Code extension)
-- **Dillinger.io** - Online markdown editor with PDF export
-- **StackEdit.io** - Markdown editor with PDF export
-- **Marked 2** (macOS) - Professional markdown previewer
+## Suggested structure for the source `.md`
 
-### Option 3: Print Web Page to PDF
+- `# Framework name` (single H1; the script uses this as the PDF title)
+- One-paragraph summary
+- `## Sections` for each part of the framework
+- Tables, lists, and fenced code blocks render fine in PDF.
 
-1. Open the framework page in browser (e.g., https://learning.nyuchi.com/framework)
-2. Press Ctrl/Cmd + P (Print)
-3. Select "Save as PDF"
-4. Adjust margins and remove headers/footers
-5. Save with appropriate filename
-
-### Option 4: Professional Design Tools
-
-Create professionally designed PDFs with branding:
-
-- **Canva** - Easy drag-and-drop design
-- **Adobe InDesign** - Professional layout
-- **Affinity Publisher** - One-time purchase alternative
-- **Figma** - Collaborative design tool
-
-**Professional PDF Features:**
-
-- Nyuchi Learning branding and logo
-- Table of contents with page numbers
-- Headers and footers
-- Consistent formatting and typography
-- Zimbabwe flag colors as accents
-
----
-
-## Temporary Solution
-
-Until PDFs are generated, the download links will:
-
-- Fall back to opening the web page
-- Show a "PDF coming soon" message
-- Or allow users to generate their own PDF using the methods above
-
-## File Specifications
-
-### Markdown Files (.md)
-
-- **Format**: GitHub-flavored Markdown
-- **Benefits:**
-  - Easy to edit and version control
-  - Can be converted to multiple formats (PDF, HTML, DOCX)
-  - Readable as plain text
-  - Perfect for collaboration and contributions
-  - Searchable and accessible
-
-### PDF Files (.pdf)
-
-- **Format**: PDF/A for long-term archival
-- **Max Size**: 10MB per file
-- **Branding**: Include Nyuchi Learning logo
-- **Licensing**: Include open framework license text
-- **Version**: Add version number and date
-- **Features**: Table of contents, page numbers, headers/footers
-
-## License Text to Include:
+## Licence text we recommend including in each framework
 
 ```
-K-12 Digital Campus Framework
-Created by Nyuchi Learning (Division of Nyuchi Africa)
-Version 1.0 | October 2025
+<Framework name>
+Bundu Education — a programme of the Bundu Foundation
+Version <x.y> | <Month Year>
 
-This framework is open and freely shareable.
-You may use, copy, adapt, and distribute this framework.
-No attribution required, but appreciated.
+Open and freely shareable. You may use, copy, adapt, and distribute
+this framework. No attribution required, but appreciated.
 
-For updates and more frameworks: https://learning.nyuchi.com
+Updates: https://bundu.org/education
 ```
