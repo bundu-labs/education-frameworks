@@ -7,11 +7,11 @@ URL downloads instead of rendering inline.
 
 ## Available files
 
-| Slug                          |     Markdown      |        PDF        |
-| ----------------------------- | :---------------: | :---------------: |
-| k12-digital-campus-framework  |        ✅         |        ✅         |
-| k12-support-process-framework |        ✅         |        ✅         |
-| digital-literacy-framework    | ⏳ pending source | ⏳ pending source |
+| Slug                          | Markdown | PDF |
+| ----------------------------- | :------: | :-: |
+| k12-digital-campus-framework  |    ✅    | ✅  |
+| k12-support-process-framework |    ✅    | ✅  |
+| digital-literacy-framework    |    ✅    | ✅  |
 
 ## Regenerating PDFs
 
