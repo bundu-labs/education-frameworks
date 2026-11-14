@@ -61,5 +61,5 @@ Version <x.y> | <Month Year>
 Open and freely shareable. You may use, copy, adapt, and distribute
 this framework. No attribution required, but appreciated.
 
-Updates: https://bundu.org/education
+Updates: https://www.bundu.org/education
 ```

@@ -666,4 +666,4 @@ We are not catching up. We are leapfrogging. We disrupt to enable and to guide, 
 - WAEC, NECO, JAMB, KCSE / KNEC, ZIMSEC, NSC / Umalusi, UNEB, NECTA, REB / NESA, NaCCA — examination councils.
 - Tool publishers: Learning Equality (Kolibri), Eneza Education, Siyavula, Ubongo, eLimu, African Storybook, Bloom Library.
 
-Updates and the live version: <https://bundu.org/education/k12-digital-campus>
+Updates and the live version: <https://www.bundu.org/education/k12-digital-campus>

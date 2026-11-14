@@ -718,7 +718,7 @@ A four-phase rollout — Foundation, Skill Building, Advanced Skills, Continuous
 
 Download, adapt, and share. If you want help with the rollout, Nyuchi Learning is the commercial partner.
 
-Updates and the live version: <https://bundu.org/education/digital-literacy>
+Updates and the live version: <https://www.bundu.org/education/digital-literacy>
 
 ---
 
