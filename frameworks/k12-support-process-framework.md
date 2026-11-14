@@ -732,8 +732,8 @@ Released under an **Open Framework Licence**:
 ---
 
 **For more information**
-Website: <https://bundu.org/education>
-Framework page: <https://bundu.org/education/support-process>
+Website: <https://www.bundu.org/education>
+Framework page: <https://www.bundu.org/education/support-process>
 
 ---
 
