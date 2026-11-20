@@ -183,7 +183,7 @@ Backend technical infrastructure support and complex troubleshooting.
 
 #### Team Composition
 
-- 2-4 IT support specialists
+- 2-4 IT service specialists
 - 1 IT manager
 - 1 network administrator
 - Security team (shared/consultative)
