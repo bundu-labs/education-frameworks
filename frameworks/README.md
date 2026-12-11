@@ -51,15 +51,21 @@ serves them together.
 - `## Sections` for each part of the framework
 - Tables, lists, and fenced code blocks render fine in PDF.
 
-## Licence text we recommend including in each framework
+## Licence
+
+Every framework is licensed under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Anyone may use, copy, adapt and share it, commercially or not, as long as they
+give credit, link to the licence and say what they changed.
+
+Each framework carries the same licence block. Put it in any new one:
 
 ```
-<Framework name>
-Bundu Education — a programme of the Bundu Foundation
-Version <x.y> | <Month Year>
+### Licence
 
-Open and freely shareable. You may use, copy, adapt, and distribute
-this framework. No attribution required, but appreciated.
+© Bundu Foundation. Licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Updates: https://www.bundu.org/education
+How to cite. Bundu Foundation, <Framework name>, version <x.y>,
+Bundu Education. Licensed under CC BY 4.0. <framework page URL>
 ```

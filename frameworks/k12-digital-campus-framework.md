@@ -7,7 +7,7 @@
 **Version:** 2.0
 **Date:** May 2026
 **Published by:** Bundu Education — a programme of the Bundu Foundation
-**License:** Open Framework Licence — free to use, copy, adapt, and share
+**Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, copy, adapt, and share, with credit
 
 ---
 
@@ -642,14 +642,18 @@ We are not catching up. We are leapfrogging. We disrupt to enable and to guide, 
 **Companion product.** Nyuchi Learning is the commercial expression — the cohort-based programme that helps schools roll out this framework.
 **Philosophy.** Ubuntu — "I am because we are."
 
-### Open Framework Licence
+### Licence
 
-- ✅ Free to use, copy, and distribute.
-- ✅ Adapt and modify to fit your school's context.
-- ✅ Share your improvements with other schools.
-- ✅ Use for commercial or non-commercial purposes.
+© Bundu Foundation. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-**Attribution.** Please credit "Bundu Foundation — Bundu Education" when sharing or adapting this framework.
+- ✅ Use, copy and share it, in any medium or format.
+- ✅ Adapt it to your school, district or country, and share your version.
+- ✅ Use it for commercial or non-commercial purposes.
+- ✅ The one condition: give credit, link to the licence, and say if you changed anything.
+
+**How to cite.** Bundu Foundation, _K-12 Digital Campus Framework_, version 2.0, Bundu Education. Licensed under CC BY 4.0. <https://www.bundu.org/education/k12-digital-campus>
+
+Tell us you adapted it, so we can learn from your rollout and point others to it: <https://www.bundu.org/education>
 
 ---
 

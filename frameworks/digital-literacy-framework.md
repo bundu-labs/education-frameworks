@@ -8,7 +8,7 @@ A free, mobile-first digital literacy framework for K-12 students, teachers, par
 
 **Positioning.** We build at the frontier. We name the gap and build past it. AI is disrupting work, knowledge, and learning everywhere; preparing African learners means designing for that disruption, not insulating from it. We disrupt to enable and guide, not to compete. We don't benchmark off US markers — the Bundu Foundation publishes African open standards, and this framework benchmarks against those. **Built for Africa.**
 
-Bundu Education — a programme of the Bundu Foundation. Free to use, copy, adapt, and share under an open framework licence.
+Bundu Education — a programme of the Bundu Foundation. Free to use, copy, adapt, and share under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with credit.
 
 ---
 
@@ -730,6 +730,21 @@ Updates and the live version: <https://www.bundu.org/education/digital-literacy>
 **Foundation research role.** The Bundu Foundation's main activity is research into infrastructure gaps in African and emerging markets. Where existing African standards apply (AU Malabo Convention, AU Child Online Safety and Empowerment Policy, A4AI 1-for-2, country DPAs and curricula), this framework adopts them. Where standards are missing, the Foundation publishes new open standards that frameworks and operators can benchmark against. Built for Africa.
 **Companion product.** Nyuchi Learning is the cohort-based commercial programme that helps schools and ministries roll out this framework.
 **Philosophy.** Ubuntu — "I am because we are."
+
+---
+
+## Licence
+
+© Bundu Foundation. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+- ✅ Use, copy and share it, in any medium or format.
+- ✅ Adapt it to your school, district or country, and share your version.
+- ✅ Use it for commercial or non-commercial purposes.
+- ✅ The one condition: give credit, link to the licence, and say if you changed anything.
+
+**How to cite.** Bundu Foundation, _Digital Literacy Framework for Africa_, version 2.0, Bundu Education. Licensed under CC BY 4.0. <https://www.bundu.org/education/digital-literacy>
+
+Tell us you adapted it, so we can learn from your rollout and point others to it: <https://www.bundu.org/education>
 
 ---
 
