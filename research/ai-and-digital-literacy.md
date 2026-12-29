@@ -32,7 +32,7 @@ keeps the two apart.
    DigComp. None is written for shared devices, mobile money or African
    languages first. That is the work left for this framework to do.
 5. Devices and training alone have a mixed record on learning results
-   [R, EDTECH-REVIEW]. The frameworks should ask schools to measure what
+   [D, EDTECH-REVIEW]. The frameworks should ask schools to measure what
    learners can do, not count devices or certificates.
 
 ## 2. Africa: continental policy
@@ -160,7 +160,18 @@ publishing progress against a target (Nigeria).
 - A 2 GB mobile broadband plan cost a median 4.2% of monthly income per person,
   against a 2% affordability target [D, ITU].
 
-## 6. Other emerging markets
+## 6. School infrastructure and evidence
+
+- In sub-Saharan Africa the share of primary schools with electricity was 32% in
+  2020, against 30% in 2015 [D, GEM-MON].
+- Initial spending on education technology is estimated at 25% or less of its
+  eventual total cost [D, GEM-TECH].
+- A review of studies with credible causal designs in developing countries found
+  that access to technology alone is not sufficient to improve learning, and
+  that improvements to instruction and self-led learning had the strongest
+  results [D, EDTECH-REVIEW].
+
+## 7. Other emerging markets
 
 | Country              | Approach                                                                                                | Mark |
 | -------------------- | ------------------------------------------------------------------------------------------------------- | ---- |
@@ -175,7 +186,7 @@ Two routes appear: a separate subject (UAE, India) and weaving AI into existing
 subjects or electives (Indonesia). Vietnam's
 small fixed allocation is the closest model for a crowded timetable.
 
-## 7. Reference frameworks
+## 8. Reference frameworks
 
 **UNESCO AI competency framework for students (2024)** [D, UNESCO-S]. Twelve
 competencies in four dimensions (human-centred mindset, ethics of AI, AI
@@ -195,7 +206,7 @@ literacy.
 **DigComp 3.0 (European Commission, 2025)** [R]. Builds AI competence into all
 21 digital competences.
 
-## 8. What this means for the rebuild
+## 9. What this means for the rebuild
 
 These are design decisions for version 3.0 of the Digital Literacy Framework,
 proposed from the evidence above.
@@ -215,7 +226,7 @@ proposed from the evidence above.
    a starting route.
 7. **Measure what learners can do**, and record what worked and what did not.
 
-## 9. Claims in version 2.0 to fix
+## 10. Claims in version 2.0 to fix
 
 - "68% of African adults encountered at least one scam in the past year." The
   TransUnion 68% found so far is for South African consumers targeted between
@@ -229,7 +240,7 @@ proposed from the evidence above.
   based on cognitive development research" have no source. Source or soften.
 - The source list has names without links.
 
-## 10. Still to research
+## 11. Still to research
 
 Official texts for every [R] claim used in a framework; Mauritius, Morocco,
 Ethiopia and francophone and lusophone Africa in more depth; school-level
@@ -254,6 +265,10 @@ African-language AI tools, checked one by one.
 | GSMA-2026     | GSMA, [The Mobile Economy Africa 2026](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/06/The-Mobile-Economy-Africa-2026.pdf)                                           |
 | ITWEB         | ITWeb, [SA's draft AI policy officially retracted](https://www.itweb.co.za/article/sas-draft-ai-policy-officially-retracted/LPp6V7rBVwJ7DKQz)                                                                                  |
 | EDTECH-REVIEW | World Bank, [EdTech in Developing Countries: A Review of the Evidence](https://openknowledge.worldbank.org/server/api/core/bitstreams/6ac08b1a-d072-4727-8678-d42bbee86a8a/content)                                            |
+
+Section 6 also uses the UNESCO Global Education Monitoring Report 2023:
+[GEM-MON](https://gem-report-2023.unesco.org/monitoring-7/) and
+[GEM-TECH](https://gem-report-2023.unesco.org/technology-in-education/).
 
 Reports behind the other [R] claims:
 [South Africa coding and robotics](https://cambrilearn.com/blog/the-benefits-of-robotics-for-kids),
