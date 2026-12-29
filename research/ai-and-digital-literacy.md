@@ -175,8 +175,8 @@ publishing progress against a target (Nigeria).
 
 | Country              | Approach                                                                                                | Mark |
 | -------------------- | ------------------------------------------------------------------------------------------------------- | ---- |
-| India                | AI and computational thinking compulsory from Class 3 in 2026-27; teacher training is the reported gap  | [R]  |
-| China                | AI teaching required in schools; scope (national or city by city) and hours are reported inconsistently | [R]  |
+| India                | CBSE: computational thinking from Class 3 (50 hours a year), AI basics from Class 6, 2026-27. See below | [D]  |
+| China                | National guide to general AI education for all school stages, May 2025; no national hours. See below    | [D]  |
 | United Arab Emirates | AI a school subject from kindergarten to Grade 12 from 2025-26                                          | [R]  |
 | Vietnam              | AI across grades 1 to 12 from 2026-27 after a pilot, about 12 periods a class a year                    | [R]  |
 | Indonesia            | Coding and AI as an elective from Grades 5, 7 and 10, phased from 2025-26                               | [R]  |
@@ -185,6 +185,34 @@ publishing progress against a target (Nigeria).
 Two routes appear: a separate subject (UAE, India) and weaving AI into existing
 subjects or electives (Indonesia). Vietnam's
 small fixed allocation is the closest model for a crowded timetable.
+
+### Asian AI literacy programmes compared (December 2026)
+
+- **China** [D]: guide from the Ministry of Education's basic education teaching
+  committee (read as republished full text, not on moe.gov.cn). Knowledge,
+  skills, thinking and values at primary, junior and senior secondary. Primary
+  includes visual programming and data collection and labelling. [CN-GUIDE]
+- **China, use of generative AI** [R]: a companion guide is reported to bar
+  primary pupils from using open generative tools on their own.
+- **India** [D]: CBSE curriculum for Classes 3 to 8; Classes 6 to 8 have 100
+  hours a year for computational thinking and AI together. [IN-CBSE]
+- **Singapore** [D]: no set work needing direct AI use in Primary 1 to 3;
+  education tools only, supervised, in Primary 4 to 6; 10 mandatory hours of
+  Code for Fun from Primary 4. [SG-MOE]
+- **South Korea** [D]: AI literacy inside the informatics subject; AI focus
+  schools from 730 to 2,000 by 2028 (minister's briefing). [KR-PLAN]
+- **Japan** [D]: a guideline on generative AI use, not a curriculum. Human
+  judgement is final; no blanket ban or requirement. [JP-MEXT]
+
+Possible additions to strand E and to Primary outcomes (not yet adopted):
+computational thinking without devices, learning from data by doing it, and an
+age rule for direct AI use.
+
+[CN-GUIDE]: https://www.bjesr.cn/ywbm/jyfzyjzx/zyxz/2025-05-27/53910.html
+[IN-CBSE]: https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri_2026-27.pdf
+[SG-MOE]: https://www.moe.gov.sg/news/parliamentary-replies/20260506-ai-usage-in-schools
+[KR-PLAN]: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156727284
+[JP-MEXT]: https://www.mext.go.jp/content/20250422-mxt_shuukyo01-000030823_001.pdf
 
 ## 8. Reference frameworks
 
