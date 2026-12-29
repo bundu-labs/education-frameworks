@@ -334,9 +334,9 @@ write through <https://www.bundu.org/education>.
 
 ## About this framework
 
-**Programme.** Bundu Education, a programme of the Bundu Foundation.
+**Programme.** Bundu Education, a programme of the Bundu Foundation.\
 **Companion product.** Nyuchi Learning is a commercial programme that helps
-schools roll out this framework. The framework is free and does not require it.
+schools roll out this framework. The framework is free and does not require it.\
 **Live version.** <https://www.bundu.org/education/k12-digital-campus>
 
 ### Sources

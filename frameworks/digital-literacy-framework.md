@@ -325,7 +325,7 @@ If you want help with a rollout, Nyuchi Learning is the commercial partner.
 
 ## About this framework
 
-**Programme.** Bundu Education, a programme of the Bundu Foundation.
+**Programme.** Bundu Education, a programme of the Bundu Foundation.\
 **Live version.** <https://www.bundu.org/education/digital-literacy>
 
 ### Sources
