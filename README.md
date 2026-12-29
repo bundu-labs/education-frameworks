@@ -10,7 +10,8 @@ Foundation and written for African and emerging-market contexts first.
 | K-12 Support Process        | [Markdown](frameworks/k12-support-process-framework.md) | <https://www.bundu.org/education/support-process>    |
 
 The evidence behind the next versions is in the
-[research base](research/ai-and-digital-literacy.md).
+[research base](research/ai-and-digital-literacy.md), with the evidence on
+[AI, work and learning](research/ai-and-work.md) beside it.
 
 ## How a change reaches bundu.org
 
