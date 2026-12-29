@@ -9,6 +9,9 @@ Foundation and written for African and emerging-market contexts first.
 | Digital Literacy for Africa | [Markdown](frameworks/digital-literacy-framework.md)    | <https://www.bundu.org/education/digital-literacy>   |
 | K-12 Support Process        | [Markdown](frameworks/k12-support-process-framework.md) | <https://www.bundu.org/education/support-process>    |
 
+The evidence behind the next versions is in the
+[research base](research/ai-and-digital-literacy.md).
+
 ## How a change reaches bundu.org
 
 This repository is the only place to edit a framework.
