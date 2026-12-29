@@ -1,0 +1,19 @@
+{
+  "name": "@bundu-labs/education-frameworks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bundu Education frameworks: open curriculum and school technology frameworks.",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "scripts": {
+    "pdf": "node scripts/build-framework-pdfs.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.4.1",
+    "puppeteer": "^26.1.0",
+    "vite-plus": "^1.12.0"
+  }
+}

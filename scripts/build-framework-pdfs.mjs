@@ -1,31 +1,23 @@
 #!/usr/bin/env node
 /**
- * Convert framework Markdown files to print-ready PDFs.
+ * Convert the framework Markdown files to print-ready PDFs.
  *
- * Reads every *.md (except README.md) from
- * apps/bundu/public/education/frameworks/ and writes a *.pdf next to it.
- * Run after editing a framework so the live site can serve both formats.
+ * Reads every frameworks/*.md and writes dist/<same name>.pdf. The publish
+ * workflow runs this on each push to main and puts the files on the `pdf`
+ * branch, where bundu.org reads them.
  *
- *   npm --workspace=@bundu/www run frameworks:pdf
- *
- * Heavy deps (puppeteer) live in devDependencies so prod builds stay
- * lean — the generated PDFs commit alongside the .md sources.
+ *   npm run pdf
  */
 
-import { readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { marked } from "marked";
 import puppeteer from "puppeteer";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const FRAMEWORK_DIR = path.resolve(
-  HERE,
-  "..",
-  "public",
-  "education",
-  "frameworks",
-);
+const FRAMEWORK_DIR = path.resolve(HERE, "..", "frameworks");
+const OUT_DIR = path.resolve(HERE, "..", "dist");
 
 const PRINT_CSS = `
   :root { color-scheme: light; }
@@ -102,8 +94,10 @@ async function generate() {
     return;
   }
 
+  await mkdir(OUT_DIR, { recursive: true });
+
   const browser = await puppeteer.launch({
-    headless: "new",
+    headless: true,
     // Allow running in restricted environments (CI containers, devcontainers
     // running as root). Safe here because we only render local trusted HTML.
     args: ["--no-sandbox", "--disable-setuid-sandbox"],
@@ -111,10 +105,7 @@ async function generate() {
   try {
     for (const filename of targets) {
       const mdPath = path.join(FRAMEWORK_DIR, filename);
-      const pdfPath = path.join(
-        FRAMEWORK_DIR,
-        filename.replace(/\.md$/, ".pdf"),
-      );
+      const pdfPath = path.join(OUT_DIR, filename.replace(/\.md$/, ".pdf"));
       const markdown = await readFile(mdPath, "utf8");
       const title = deriveTitle(markdown, filename.replace(/\.md$/, ""));
       const body = marked.parse(markdown);

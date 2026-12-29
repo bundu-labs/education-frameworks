@@ -1,0 +1,65 @@
+name: Publish PDFs
+
+# Builds a PDF of each framework. On main the files are pushed to the `pdf`
+# branch (one commit, replaced each time), which bundu.org reads. On a pull
+# request they are only built, to show the change still renders.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build PDFs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run pdf
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pdfs
+          path: dist/*.pdf
+          if-no-files-found: error
+
+  publish:
+    name: Publish PDFs
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: pdfs
+          path: out
+      - name: Push the PDFs to the pdf branch
+        working-directory: out
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init -q -b pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- *.pdf
+          git commit -q -m "chore: publish framework PDFs from $GITHUB_SHA"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pdf
